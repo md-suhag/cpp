@@ -5,11 +5,12 @@ int main() {
     
     string s;
 
-    cin >> s;
+    // cin >> s;
+    getline(cin,s);
 
     sort(s.begin(), s.end());
 
     cout << s << endl;
-    
+
     return 0;
 }
